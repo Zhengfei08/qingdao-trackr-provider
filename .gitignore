@@ -1,0 +1,12 @@
+# 构建时不打包这些
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地配置与凭据
+.env
+
+# 运行产物
+*.log
+.pid
