@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "city": "青岛",
+    "adcode": "370200",
+    "coordSystem": "WGS-84",
+    "dataType": "DEMO",
+    "note": "这是用于本地联调的示例线路数据，站点名称取自公开线路资料，坐标沿真实街道方向近似布置，不代表实际站点精确位置。拿到青岛开放网授权后，请用 scripts/fetch_stops.py 生成正式数据，或从官方数据补齐精确坐标。",
+    "generatedAt": "2026-12-02"
+  },
+  "lines": [
+    {
+      "lineId": "qd-1-0",
+      "name": "1路",
+      "lineNo": "1",
+      "direction": 0,
+      "startStop": "四方",
+      "endStop": "湖北路",
+      "firstTime": "04:40",
+      "lastTime": "22:30",
+      "price": "1元",
+      "stops": [
+        { "stopId": "1-01", "name": "四方", "order": 1, "lat": 36.0968, "lng": 120.3602 },
+        { "stopId": "1-02", "name": "嘉定路", "order": 2, "lat": 36.0941, "lng": 120.3548 },
+        { "stopId": "1-03", "name": "小村庄", "order": 3, "lat": 36.0913, "lng": 120.3499 },
+        { "stopId": "1-04", "name": "抚顺路", "order": 4, "lat": 36.0879, "lng": 120.3451 },
+        { "stopId": "1-05", "name": "海泊桥", "order": 5, "lat": 36.0861, "lng": 120.3392 },
+        { "stopId": "1-06", "name": "威海路", "order": 6, "lat": 36.0832, "lng": 120.3341 },
+        { "stopId": "1-07", "name": "台东", "order": 7, "lat": 36.0805, "lng": 120.3298 },
+        { "stopId": "1-08", "name": "延安二路", "order": 8, "lat": 36.0771, "lng": 120.3256 },
+        { "stopId": "1-09", "name": "延安路", "order": 9, "lat": 36.0738, "lng": 120.3218 },
+        { "stopId": "1-10", "name": "大连路", "order": 10, "lat": 36.0706, "lng": 120.3192 },
+        { "stopId": "1-11", "name": "齐东路", "order": 11, "lat": 36.0681, "lng": 120.3171 },
+        { "stopId": "1-12", "name": "莱芜二路", "order": 12, "lat": 36.0658, "lng": 120.3159 },
+        { "stopId": "1-13", "name": "青医附院", "order": 13, "lat": 36.0635, "lng": 120.3169 },
+        { "stopId": "1-14", "name": "大学路", "order": 14, "lat": 36.0612, "lng": 120.3198 },
+        { "stopId": "1-15", "name": "湖北路", "order": 15, "lat": 36.0602, "lng": 120.3241 }
+      ]
+    },
+    {
+      "lineId": "qd-26-0",
+      "name": "26路",
+      "lineNo": "26",
+      "direction": 0,
+      "startStop": "台东",
+      "endStop": "青岛火车站",
+      "firstTime": "05:00",
+      "lastTime": "22:00",
+      "price": "1元",
+      "stops": [
+        { "stopId": "26-01", "name": "台东", "order": 1, "lat": 36.0805, "lng": 120.3298 },
+        { "stopId": "26-02", "name": "威海路", "order": 2, "lat": 36.0832, "lng": 120.3341 },
+        { "stopId": "26-03", "name": "海泊桥", "order": 3, "lat": 36.0861, "lng": 120.3392 },
+        { "stopId": "26-04", "name": "抚顺路", "order": 4, "lat": 36.0879, "lng": 120.3451 },
+        { "stopId": "26-05", "name": "小村庄", "order": 5, "lat": 36.0913, "lng": 120.3499 },
+        { "stopId": "26-06", "name": "嘉定路", "order": 6, "lat": 36.0941, "lng": 120.3548 },
+        { "stopId": "26-07", "name": "人民路", "order": 7, "lat": 36.0975, "lng": 120.3588 },
+        { "stopId": "26-08", "name": "四方", "order": 8, "lat": 36.0968, "lng": 120.3602 },
+        { "stopId": "26-09", "name": "沧口路", "order": 9, "lat": 36.1021, "lng": 120.3684 },
+        { "stopId": "26-10", "name": "振华路", "order": 10, "lat": 36.1098, "lng": 120.3791 },
+        { "stopId": "26-11", "name": "永平路", "order": 11, "lat": 36.1172, "lng": 120.3902 },
+        { "stopId": "26-12", "name": "书院路", "order": 12, "lat": 36.1241, "lng": 120.4001 },
+        { "stopId": "26-13", "name": "李村", "order": 13, "lat": 36.1312, "lng": 120.4104 },
+        { "stopId": "26-14", "name": "青峰路", "order": 14, "lat": 36.1258, "lng": 120.4188 },
+        { "stopId": "26-15", "name": "青岛火车站", "order": 15, "lat": 36.0648, "lng": 120.3157 }
+      ]
+    },
+    {
+      "lineId": "qd-31-0",
+      "name": "31路",
+      "lineNo": "31",
+      "direction": 0,
+      "startStop": "团岛",
+      "endStop": "青岛火车站",
+      "firstTime": "05:10",
+      "lastTime": "22:20",
+      "price": "1元",
+      "stops": [
+        { "stopId": "31-01", "name": "团岛", "order": 1, "lat": 36.0552, "lng": 120.3041 },
+        { "stopId": "31-02", "name": "西镇", "order": 2, "lat": 36.0571, "lng": 120.3082 },
+        { "stopId": "31-03", "name": "云南路", "order": 3, "lat": 36.0589, "lng": 120.3111 },
+        { "stopId": "31-04", "name": "栈桥", "order": 4, "lat": 36.0602, "lng": 120.3142 },
+        { "stopId": "31-05", "name": "中山路", "order": 5, "lat": 36.0621, "lng": 120.3158 },
+        { "stopId": "31-06", "name": "安徽路", "order": 6, "lat": 36.0638, "lng": 120.3167 },
+        { "stopId": "31-07", "name": "湖北路", "order": 7, "lat": 36.0651, "lng": 120.3176 },
+        { "stopId": "31-08", "name": "青岛火车站", "order": 8, "lat": 36.0663, "lng": 120.3163 }
+      ]
+    }
+  ]
+}
